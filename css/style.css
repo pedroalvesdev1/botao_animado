@@ -1,0 +1,46 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+}
+
+
+.alternarBtn {
+    position: relative;
+    height: 155px;
+    width: 300px;
+    background: #ddd;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.alternarBtn.active {
+    background: #a854c4;
+}
+
+.alternarBtn .icons {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    height: 120px;
+    width: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border-radius: 50%;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+    font-size: 70px;
+    color: #999;
+}
+
+.alternarBtn.active .icons {
+    left: calc(100% - 120px - 20px);
+    color: #a854c4;
+    transition: all 0.4s ease;
+}
